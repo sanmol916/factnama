@@ -44,104 +44,317 @@ premium, aesthetic, 16:9.
 
 ---
 
-## 🎬 SCENE-BY-SCENE IMAGE PROMPTS
-> Each scene ≈ 2 sec. Paste the `[STYLE]` block (below) at the END of every prompt before generating. Animate each image with the `[MOTION]` block to get a 2-sec clip.
+## 🎬 SCENE PROMPTS (each is ONE complete, copy-paste prompt — style already included)
+> Each scene ≈ 2 sec. Just copy the whole block and generate. After generating, animate each image with the `[MOTION]` block below to get the 2-sec clip.
 
-### 🎨 [STYLE] — paste at the end of every image prompt
+**Scene 1**
 ```
-FACTS scene style: stylized painterly illustrated BACKGROUND in a muted single-color tone,
-softly blurred and atmospheric so it recedes. The MAIN SUBJECT is rendered as a high-end
-realistic 3D animation (Unreal Engine / Arcane-style) — clearly animated but ultra-detailed,
-expressive realistic face, detailed skin/hair/fabric, razor-sharp focus, lit by its own warm
-glow so it pops out of the frame. Floating glowing particles, soft light bloom, volumetric
-light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood.
-HISTORICALLY ACCURATE period-correct clothing, props and setting. Shallow depth of field, 16:9.
+A warm glowing roti on a thali with steam rising, dark background. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 2**
+```
+Extreme close-up of a fresh roti puffing up, golden glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 3**
+```
+A family eating in a dim warm-lit room with glowing roti on plates. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with expressive realistic faces, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, warm dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 4**
+```
+A glowing question mark floating over a single roti, dark mood. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 5**
+```
+A mysterious ancient hand reaching toward a glowing flatbread. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with realistic skin, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 6**
+```
+A roti glowing oddly with a question mark, surprising reveal mood. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 7**
+```
+A cinematic title-reveal frame with a glowing wild-grain silhouette on a dark background. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 8**
+```
+A vast prehistoric landscape at golden dawn, painterly, glowing. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 9**
+```
+Primitive humans wandering wild grasslands, soft warm light. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with expressive realistic faces and animal-skin clothing, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood; historically accurate prehistoric clothing and setting; shallow depth of field, 16:9.
+```
+**Scene 10**
+```
+Empty wild plains with no farms, muted tone, dramatic glow. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 11**
+```
+A prehistoric hunter-gatherer with a basket, warm rim glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face and animal-skin clothing, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric clothing; shallow depth of field, 16:9.
+```
+**Scene 12**
+```
+A curious primitive face noticing something, lit by warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 13**
+```
+Close-up of wild grass seeds glowing golden in a hand. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with realistic skin and seed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 14**
+```
+Wild grass seeds glowing like treasure, reveal moment. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed seed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 15**
+```
+Modern wheat fading into the background while wild grass glows in front. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 16**
+```
+Wild grasses swaying on hills at dusk with soft glowing tips. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 17**
+```
+Ancient hands gathering wild seeds into a pouch, warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with realistic skin, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 18**
+```
+A person struggling to chew hard seeds, dim firelit face. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 19**
+```
+Close-up of hard seeds glowing on a stone, tough texture. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 20**
+```
+A thoughtful prehistoric face with a sudden idea, warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 21**
+```
+A glowing flat grinding stone revealed in dramatic light. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed stone texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric prop; shallow depth of field, 16:9.
+```
+**Scene 22**
+```
+Two grinding stones glowing on a dark atmospheric background. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed stone texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 23**
+```
+Ancient hands grinding seeds between two stones, warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with realistic skin and stone texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 24**
+```
+A pile of coarse flour glowing on a stone with dust particles. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 25**
+```
+Close-up of rough ancient flour texture, golden glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 26**
+```
+Water poured into flour, glowing dough forming, warm light. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 27**
+```
+Ancient hands shaping a rough dough ball, soft glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with realistic skin and dough texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 28**
+```
+A crackling fire glowing in the dark, anticipation mood. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed flame, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing embers and particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 29**
+```
+An empty primitive setting with only fire and stones, dim glow. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing embers and particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 30**
+```
+A hot flat stone glowing red-orange beside a fire. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed glowing stone texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing embers and particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 31**
+```
+Dough pressed onto a glowing hot stone with sizzling glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing embers and particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 32**
+```
+Dough slowly cooking on a hot stone with steam rising, warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles and steam, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 33**
+```
+The first flatbread glowing like treasure on the stone. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 34**
+```
+Close-up of a rustic ancient flatbread with a golden crisp glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed crisp texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 35**
+```
+An amazed ancient person tasting the bread, wonder on the face. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 36**
+```
+A delighted glowing face with magical warm light around it. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, magical dreamy mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 37**
+```
+The flatbread glowing grandly with symbolic dramatic light. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 38**
+```
+A glowing turning-point motif with a time-shift mood, dark. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 39**
+```
+Wild seeds glowing like gold in a cupped hand. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with realistic skin and seed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 40**
+```
+A thoughtful face looking at soil and seeds with an idea glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 41**
+```
+First seeds being planted in dark soil, hopeful warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with realistic skin and soil texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, hopeful dreamy mood; historically accurate setting; shallow depth of field, 16:9.
+```
+**Scene 42**
+```
+A small green sprout glowing in dark soil, sunrise tone. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, hopeful dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 43**
+```
+Wandering humans transforming into settled farmers, glow. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with expressive realistic faces and period clothing, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood; historically accurate early-civilization clothing; shallow depth of field, 16:9.
+```
+**Scene 44**
+```
+A first small settlement with huts at dusk and warm glowing windows. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood; historically accurate early-civilization setting; shallow depth of field, 16:9.
+```
+**Scene 45**
+```
+An ancient farmer in a field at golden hour with glowing crops. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face and period clothing, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, warm dreamy mood; historically accurate early-civilization clothing and setting; shallow depth of field, 16:9.
+```
+**Scene 46**
+```
+A small ancient town growing, painterly, glowing rooftops. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood; historically accurate setting; shallow depth of field, 16:9.
+```
+**Scene 47**
+```
+A grand ancient civilization skyline glowing at dusk. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood; historically accurate ancient setting; shallow depth of field, 16:9.
+```
+**Scene 48**
+```
+A single glowing roti at the center with a civilization rising around it. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 49**
+```
+Different ancient flatbreads from many cultures glowing in a row. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed textures, razor-sharp, lit by their own warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 50**
+```
+A classic Indian roti puffing on a tava, warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, warm dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 51**
+```
+Ancient Egyptian leavened bread loaves glowing, painterly. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate ancient Egyptian setting; shallow depth of field, 16:9.
+```
+**Scene 52**
+```
+An ancient tortilla on a hot stone glowing, warm tone. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; historically accurate setting; shallow depth of field, 16:9.
+```
+**Scene 53**
+```
+Many flatbreads merging into one glowing origin point. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 54**
+```
+The original wild-grain flatbread glowing as the ancestor of all bread. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 55**
+```
+A glowing montage of countless rotis worldwide, warm. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, warm dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 56**
+```
+A roti dissolving back into ancient stones and seeds, glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 57**
+```
+A glowing question mark with an anticipation mood, dark. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 58**
+```
+A roti glowing in front while farms fade behind it, reveal. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 59**
+```
+A fire-and-stone glowing before a sprout, timeline reveal. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 60**
+```
+A glowing lightbulb fun-fact motif on a dark background. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 61**
+```
+Ancient charred bread crumbs glowing under excavation light. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 62**
+```
+Archaeologists at a glowing desert dig site, dramatic. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with expressive realistic faces, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 63**
+```
+A glowing ancient burnt bread fragment on display, museum glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 64**
+```
+Amazed scientists examining the fragment in a warm lab glow. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with expressive realistic faces, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 65**
+```
+A glowing timeline showing bread appearing before farming, reveal. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 66**
+```
+Old history books glowing with pages turning in warm light. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed paper texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 67**
+```
+A hand tearing a warm glowing roti, tender mood. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with realistic skin and bread texture, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, warm tender mood; shallow depth of field, 16:9.
+```
+**Scene 68**
+```
+A roti glowing with a faint ancient timeline behind it. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 69**
+```
+A single roti glowing grandly on a dark cinematic stage. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 70**
+```
+A glowing comment-bubble motif on a dark background. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 71**
+```
+A glowing question mark with a curious warm mood. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 72**
+```
+Multiple everyday-object silhouettes glowing, a choice mood. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 73**
+```
+A glowing FACTNAMA logo with soft particles on a dark background. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 74**
+```
+A glowing Subscribe and bell icon on a warm cinematic end card. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 75**
+```
+A warm glowing "next video" teaser card on a dark background. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic dreamy mood; shallow depth of field, 16:9.
 ```
 
-### 🎞️ [MOTION] — paste into image-to-video tool for every clip
+### 🎞️ [MOTION] — paste into your image-to-video tool for every clip
 ```
 Subtle cinematic motion only. Gentle glow flicker and soft light pulse on the subject, slow
 drifting particles and faint haze, very slight background sway. The main subject stays mostly
 still with only tiny natural movement (gentle breathing, slight cloth/hair sway). No large
 movements, no walking, no fast action. Slow, smooth, dreamy, stable, sharp. 2-second clip.
 ```
-
-### Scene list
-1. A warm glowing roti on a thali, steam rising, dark background.
-2. Extreme close-up of a fresh roti puffing up, golden glow.
-3. A family eating in a dim warm-lit room, glowing roti on plates.
-4. A glowing question mark floating over a single roti, dark mood.
-5. A mysterious ancient hand reaching toward a glowing flatbread.
-6. A roti glowing oddly, question mark, surprising reveal mood.
-7. FACTNAMA title reveal, glowing grain silhouette, dark background.
-8. Vast prehistoric landscape at golden dawn, painterly, glowing.
-9. Primitive humans wandering wild grasslands, soft warm light.
-10. Empty wild plains, no farms, muted tone, dramatic glow.
-11. A prehistoric hunter-gatherer with a basket, warm rim glow.
-12. A curious primitive face noticing something, lit by warm glow.
-13. Close-up of wild grass seeds glowing golden in hand.
-14. Wild grass seeds glowing like treasure, reveal moment.
-15. Modern wheat fading into background, wild grass glowing in front.
-16. Wild grasses swaying on hills at dusk, soft glowing tips.
-17. Ancient hands gathering wild seeds into a pouch, warm glow.
-18. A person struggling to chew hard seeds, dim firelit face.
-19. Close-up of hard seeds glowing on a stone, tough texture.
-20. A thoughtful prehistoric face with an idea, warm glow.
-21. A glowing flat grinding stone revealed in dramatic light.
-22. Two grinding stones glowing, dark atmospheric background.
-23. Ancient hands grinding seeds between two stones, warm glow.
-24. Pile of coarse flour glowing on a stone, dust particles.
-25. Close-up of rough ancient flour texture, golden glow.
-26. Water poured into flour, glowing dough forming, warm light.
-27. Ancient hands shaping a rough dough ball, soft glow.
-28. A crackling fire glowing in the dark, anticipation mood.
-29. Empty primitive setting, only fire and stones, dim glow.
-30. A hot flat stone glowing red-orange beside fire.
-31. Dough pressed onto a glowing hot stone, sizzling glow.
-32. Dough slowly cooking on hot stone, steam rising, warm glow.
-33. The first flatbread glowing like treasure on the stone.
-34. Close-up of a rustic ancient flatbread, golden crisp glow.
-35. An amazed ancient person tasting the bread, wonder on face.
-36. A delighted glowing face, magical warm light around.
-37. The flatbread glowing grandly, symbolic dramatic light.
-38. A glowing turning-point motif, time-shift mood, dark.
-39. Wild seeds glowing like gold in a cupped hand.
-40. A thoughtful face looking at soil and seeds, idea glow.
-41. First seeds being planted in soil, hopeful warm glow.
-42. A small green sprout glowing in dark soil, sunrise tone.
-43. Wandering humans transforming into settled farmers, glow.
-44. First small settlement with huts at dusk, warm glowing windows.
-45. An ancient farmer in a field at golden hour, glowing crops.
-46. A small ancient town growing, painterly, glowing rooftops.
-47. A grand ancient civilization skyline glowing at dusk.
-48. A single glowing roti at center, civilization rising around it.
-49. Different ancient flatbreads from many cultures glowing in a row.
-50. A classic Indian roti puffing on a tava, warm glow.
-51. Ancient Egyptian leavened bread loaves glowing, painterly.
-52. Ancient tortilla on a hot stone glowing, warm tone.
-53. Many flatbreads merging into one glowing origin point.
-54. The original wild-grain flatbread glowing as the ancestor.
-55. A glowing montage of countless rotis worldwide, warm.
-56. Roti dissolving back into ancient stones and seeds, glow.
-57. A glowing question mark with anticipation mood, dark.
-58. Roti glowing in front, farms fading behind it, reveal.
-59. Fire-and-stone glowing before a sprout, timeline reveal.
-60. A glowing lightbulb "fun fact" motif on dark background.
-61. Ancient charred bread crumbs glowing under excavation light.
-62. Archaeologists at a glowing desert dig site, dramatic.
-63. A glowing ancient burnt bread fragment on display, museum glow.
-64. Amazed scientists examining the fragment, warm lab glow.
-65. A glowing timeline showing bread before farming, reveal.
-66. Old history books glowing, pages turning in warm light.
-67. A hand tearing a warm glowing roti, tender mood.
-68. Roti glowing with a faint ancient timeline behind it.
-69. A single roti glowing grandly on a dark cinematic stage.
-70. A glowing comment-bubble motif, dark background.
-71. A glowing question mark, curious warm mood.
-72. Multiple everyday-object silhouettes glowing, choice mood.
-73. FACTNAMA logo glowing with soft particles, dark.
-74. Glowing Subscribe + bell icon, warm cinematic end card.
-75. A warm glowing "next video" teaser card, dark background.
 
 ---
 

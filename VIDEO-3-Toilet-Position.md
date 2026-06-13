@@ -47,104 +47,317 @@ each man. Clean, premium, aesthetic, 16:9.
 
 ---
 
-## 🎬 SCENE-BY-SCENE IMAGE PROMPTS
-> Each scene ≈ 2 sec. Paste the `[STYLE]` block (below) at the END of every prompt before generating. Animate each image with the `[MOTION]` block to get a 2-sec clip.
+## 🎬 SCENE PROMPTS (each is ONE complete, copy-paste prompt — style already included)
+> Each scene ≈ 2 sec. Just copy the whole block and generate. After generating, animate each image with the `[MOTION]` block below to get the 2-sec clip. Tone is light/comic — exaggerated funny faces are good here.
 
-### 🎨 [STYLE] — paste at the end of every image prompt
+**Scene 1**
 ```
-FACTS scene style: stylized painterly illustrated BACKGROUND in a muted single-color tone,
-softly blurred and atmospheric so it recedes. The MAIN SUBJECT is rendered as a high-end
-realistic 3D animation (Unreal Engine / Arcane-style) — clearly animated but ultra-detailed,
-expressive realistic face, detailed skin/hair/fabric, razor-sharp focus, lit by its own warm
-glow so it pops out of the frame. Floating glowing particles, soft light bloom, volumetric
-light rays, layered foreground silhouettes, cinematic depth, dramatic dreamy mood.
-HISTORICALLY ACCURATE period-correct clothing, props and setting. Shallow depth of field, 16:9.
+A glowing question mark over a funny silhouette, playful dark mood. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful dramatic mood; shallow depth of field, 16:9.
+```
+**Scene 2**
+```
+A shy primitive man covering his face, comic warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive comic realistic face and animal-skin clothing, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric clothing; shallow depth of field, 16:9.
+```
+**Scene 3**
+```
+A glowing toilet silhouette on a dark playful stage. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; shallow depth of field, 16:9.
+```
+**Scene 4**
+```
+A confused ancient face scratching his head, warm comic glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive comic realistic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 5**
+```
+Three funny ancient poses faintly glowing in a row, teaser. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with comic expressive faces, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric clothing; shallow depth of field, 16:9.
+```
+**Scene 6**
+```
+A comic trio in standing, squatting, and one-leg-up poses, glowing. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with exaggerated comic faces and animal-skin clothing, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric clothing; shallow depth of field, 16:9.
+```
+**Scene 7**
+```
+A cinematic title-reveal frame with a playful glow on a dark background. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; shallow depth of field, 16:9.
+```
+**Scene 8**
+```
+A prehistoric jungle at dawn, painterly, soft glow. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dreamy mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 9**
+```
+An empty wild landscape with no toilet, muted tone, funny mood. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, playful mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 10**
+```
+A primitive man walking into bushes, comic warm rim glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with a comic expressive face and animal-skin clothing, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, playful mood; historically accurate prehistoric clothing; shallow depth of field, 16:9.
+```
+**Scene 11**
+```
+A prehistoric man squatting naturally, dignified comic glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face and animal-skin clothing, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric clothing; shallow depth of field, 16:9.
+```
+**Scene 12**
+```
+Close-up of the natural squat posture, warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with realistic skin and clothing, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 13**
+```
+The squatting man glowing with a subtle "correct" vibe, comic. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with a confident comic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 14**
+```
+A glowing anatomy-hint illustration of the squat posture, warm. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, clean mood; shallow depth of field, 16:9.
+```
+**Scene 15**
+```
+A simple glowing diagram showing a straightened internal path, clean. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, clean mood; shallow depth of field, 16:9.
+```
+**Scene 16**
+```
+A relieved happy squatting figure, comic warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with a relieved comic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 17**
+```
+A proud primitive man posing confidently, glowing. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with a proud comic face and animal-skin clothing, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric clothing; shallow depth of field, 16:9.
+```
+**Scene 18**
+```
+A lone caveman figuring it out, playful warm light. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with a curious comic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 19**
+```
+A natural squat silhouette glowing peacefully in nature. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dreamy mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 20**
+```
+A man rubbing his tired knees while squatting, comic glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with a comic tired face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 21**
+```
+A dramatic glowing question mark with playful suspense, dark. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful dramatic mood; shallow depth of field, 16:9.
+```
+**Scene 22**
+```
+A glowing primitive seat being imagined, warm comic mood. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric setting; shallow depth of field, 16:9.
+```
+**Scene 23**
+```
+An ancient Indus Valley city at dusk, painterly, glowing. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dreamy mood; historically accurate Indus Valley setting; shallow depth of field, 16:9.
+```
+**Scene 24**
+```
+Glowing brick streets of an ancient planned city. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed brick texture, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dreamy mood; historically accurate Indus Valley setting; shallow depth of field, 16:9.
+```
+**Scene 25**
+```
+A glowing ancient brick structure revealed, mystery mood. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, mysterious mood; historically accurate Indus Valley setting; shallow depth of field, 16:9.
+```
+**Scene 26**
+```
+An ancient in-home brick toilet glowing, surprising. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed brick texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic mood; historically accurate Indus Valley setting; shallow depth of field, 16:9.
+```
+**Scene 27**
+```
+An ancient brick toilet glowing with clear space for a caption. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed brick texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic mood; historically accurate Indus Valley setting; shallow depth of field, 16:9.
+```
+**Scene 28**
+```
+Ancient covered drainage channels glowing along the streets. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dreamy mood; historically accurate Indus Valley setting; shallow depth of field, 16:9.
+```
+**Scene 29**
+```
+A glowing cross-section of the drainage system, clean. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, clean mood; shallow depth of field, 16:9.
+```
+**Scene 30**
+```
+A proud ancient engineer glowing beside his design. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face and period clothing, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic mood; historically accurate Indus Valley clothing; shallow depth of field, 16:9.
+```
+**Scene 31**
+```
+An ancient Roman city glowing at golden hour, grand. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, grand dreamy mood; historically accurate ancient Roman setting; shallow depth of field, 16:9.
+```
+**Scene 32**
+```
+A mysterious glowing Roman stone structure, teaser. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed stone texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, mysterious mood; historically accurate ancient Roman setting; shallow depth of field, 16:9.
+```
+**Scene 33**
+```
+A Roman communal toilet with rows of stone seats, glowing. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed stone texture, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, playful mood; historically accurate ancient Roman setting; shallow depth of field, 16:9.
+```
+**Scene 34**
+```
+An open Roman toilet bench with no partitions, comic glow. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed stone texture, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate ancient Roman setting; shallow depth of field, 16:9.
+```
+**Scene 35**
+```
+Romans chatting side by side on toilets, funny warm glow. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with comic expressive faces and toga clothing, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate ancient Roman clothing; shallow depth of field, 16:9.
+```
+**Scene 36**
+```
+A lively Roman toilet social scene glowing, comic. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with comic expressive faces and toga clothing, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, playful mood; historically accurate ancient Roman setting; shallow depth of field, 16:9.
+```
+**Scene 37**
+```
+A glowing crossed-out toilet-paper symbol, playful. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; shallow depth of field, 16:9.
+```
+**Scene 38**
+```
+A Roman sponge-on-a-stick tool glowing, curious. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, curious playful mood; historically accurate ancient Roman prop; shallow depth of field, 16:9.
+```
+**Scene 39**
+```
+A shared sponge-stick glowing, comic disgust mood. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, comic mood; historically accurate ancient Roman prop; shallow depth of field, 16:9.
+```
+**Scene 40**
+```
+A glowing classic sit-down toilet revealed dramatically. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic mood; shallow depth of field, 16:9.
+```
+**Scene 41**
+```
+A 1500s English inventor in a dim study, warm lamp glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face and period clothing, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic mood; historically accurate 1500s English clothing and setting; shallow depth of field, 16:9.
+```
+**Scene 42**
+```
+An early flush toilet design glowing, vintage blueprint. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed paper texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dramatic mood; historically accurate period prop; shallow depth of field, 16:9.
+```
+**Scene 43**
+```
+Skeptical old townsfolk frowning at it, dim glow. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with expressive realistic faces and period clothing, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic mood; historically accurate period clothing; shallow depth of field, 16:9.
+```
+**Scene 44**
+```
+The toilet design gathering dust under a faint glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing dust particles, soft light bloom, volumetric light rays, cinematic depth, somber mood; historically accurate period setting; shallow depth of field, 16:9.
+```
+**Scene 45**
+```
+A Victorian workshop glowing with an improved toilet on a bench. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dramatic mood; historically accurate Victorian setting; shallow depth of field, 16:9.
+```
+**Scene 46**
+```
+Many Victorian homes with glowing windows, spreading. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, layered foreground silhouettes, cinematic depth, dreamy mood; historically accurate Victorian setting; shallow depth of field, 16:9.
+```
+**Scene 47**
+```
+A comfortable-looking glowing sit-toilet, cozy warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, cozy mood; shallow depth of field, 16:9.
+```
+**Scene 48**
+```
+A glowing caution question mark over a sitting toilet, playful. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; shallow depth of field, 16:9.
+```
+**Scene 49**
+```
+A simple glowing diagram showing a bent internal path while sitting, clean. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, clean mood; shallow depth of field, 16:9.
+```
+**Scene 50**
+```
+A split glowing comparison of squat versus sit posture, clear. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, clean mood; shallow depth of field, 16:9.
+```
+**Scene 51**
+```
+A proud ancient squatting figure glowing triumphantly. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with a proud comic face and animal-skin clothing, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric clothing; shallow depth of field, 16:9.
+```
+**Scene 52**
+```
+A modern person on a toilet looking puzzled, comic glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with a puzzled comic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; modern setting; shallow depth of field, 16:9.
+```
+**Scene 53**
+```
+A glowing small foot-stool revealed under a playful spotlight. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; shallow depth of field, 16:9.
+```
+**Scene 54**
+```
+A modern toilet stool glowing in a clean bathroom, warm. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, clean cozy mood; modern setting; shallow depth of field, 16:9.
+```
+**Scene 55**
+```
+Feet on a stool recreating the squat angle, glowing diagram. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, clean mood; shallow depth of field, 16:9.
+```
+**Scene 56**
+```
+A full-circle glowing loop from squat to stool, comic. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; shallow depth of field, 16:9.
+```
+**Scene 57**
+```
+The funny one-leg-up pose glowing under a comic spotlight. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an exaggerated comic face and animal-skin clothing, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, comic mood; historically accurate prehistoric clothing; shallow depth of field, 16:9.
+```
+**Scene 58**
+```
+A trio of comic experimental poses glowing in a row. Main subjects rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with exaggerated comic faces, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, comic mood; historically accurate prehistoric clothing; shallow depth of field, 16:9.
+```
+**Scene 59**
+```
+A man trying to stand awkwardly, comic warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an awkward comic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, comic mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 60**
+```
+A man wobbling on one leg, exaggerated comic glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an exaggerated comic off-balance face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, comic mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 61**
+```
+The squatting pose glowing as the "winner", playful. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with a victorious comic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 62**
+```
+A glowing harmony-of-nature motif around the squat. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 63**
+```
+A faint forgotten ancient figure glowing softly, nostalgic. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, nostalgic dreamy mood; historically accurate prehistoric look; shallow depth of field, 16:9.
+```
+**Scene 64**
+```
+A modern doctor pointing at a squat diagram, warm glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with an expressive realistic face, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, clean mood; modern setting; shallow depth of field, 16:9.
+```
+**Scene 65**
+```
+Old and new glowing toilets merging, clever mood. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed textures, razor-sharp, lit by warm glow so they pop; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, clever playful mood; shallow depth of field, 16:9.
+```
+**Scene 66**
+```
+A cheerful glowing emoji-style motif, playful dark. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, cheerful playful mood; shallow depth of field, 16:9.
+```
+**Scene 67**
+```
+A glowing timeline from bush to modern toilet, sweeping. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; shallow depth of field, 16:9.
+```
+**Scene 68**
+```
+A glowing lightbulb fun-fact motif on a dark background. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; shallow depth of field, 16:9.
+```
+**Scene 69**
+```
+A glowing world map with warm dots over many regions. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, dreamy mood; shallow depth of field, 16:9.
+```
+**Scene 70**
+```
+A glowing green tick over the squat posture, clean confirmation. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, clean mood; shallow depth of field, 16:9.
+```
+**Scene 71**
+```
+A playful glowing toilet-and-stool setup, warm comic. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed texture, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; modern setting; shallow depth of field, 16:9.
+```
+**Scene 72**
+```
+Feet resting on a glowing stool, cozy playful glow. Main subject rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), clearly animated but ultra-detailed with realistic skin, razor-sharp, lit by its own warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, cozy playful mood; modern setting; shallow depth of field, 16:9.
+```
+**Scene 73**
+```
+A glowing comment and share motif, playful dark. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; shallow depth of field, 16:9.
+```
+**Scene 74**
+```
+A glowing FACTNAMA logo with soft particles on a dark background. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; shallow depth of field, 16:9.
+```
+**Scene 75**
+```
+A glowing Subscribe and bell icon on a warm cinematic end card. Rendered as a high-end realistic 3D animation (Unreal Engine / Arcane style), ultra-detailed, razor-sharp, lit by warm glow so it pops; stylized painterly illustrated background in a muted single-color tone, softly blurred so it recedes; floating glowing particles, soft light bloom, volumetric light rays, cinematic depth, playful mood; shallow depth of field, 16:9.
 ```
 
-### 🎞️ [MOTION] — paste into image-to-video tool for every clip
+### 🎞️ [MOTION] — paste into your image-to-video tool for every clip
 ```
 Subtle cinematic motion only. Gentle glow flicker and soft light pulse on the subject, slow
 drifting particles and faint haze, very slight background sway. The main subject stays mostly
 still with only tiny natural movement (gentle breathing, slight cloth/hair sway). No large
 movements, no walking, no fast action. Slow, smooth, dreamy, stable, sharp. 2-second clip.
 ```
-
-### Scene list
-1. A glowing question mark over a funny silhouette, playful dark mood.
-2. A shy primitive man covering his face, comic warm glow.
-3. A glowing toilet silhouette on a dark playful stage.
-4. A confused ancient face scratching head, warm comic glow.
-5. Three funny ancient poses faintly glowing in a row, teaser.
-6. Comic trio: standing, squatting, one-leg-up poses glowing.
-7. FACTNAMA title reveal, playful glow, dark background.
-8. Prehistoric jungle at dawn, painterly, soft glow.
-9. Empty wild landscape, no toilet, muted tone, funny mood.
-10. A primitive man walking into bushes, comic warm rim glow.
-11. A prehistoric man squatting naturally, dignified comic glow.
-12. Close-up of the natural squat posture, warm glow.
-13. The squatting man glowing with a subtle "correct" vibe.
-14. Glowing anatomy-hint illustration of squat posture, warm.
-15. Simple glowing diagram showing a straightened path, clean.
-16. A relieved happy squatting figure, comic warm glow.
-17. A proud primitive man posing confidently, glowing.
-18. A lone caveman figuring it out, playful warm light.
-19. Natural squat silhouette glowing peacefully in nature.
-20. A man rubbing tired knees while squatting, comic glow.
-21. A dramatic glowing "?" with playful suspense, dark.
-22. A glowing primitive seat being imagined, warm comic mood.
-23. Ancient Indus Valley city at dusk, painterly, glowing.
-24. Glowing brick streets of an ancient planned city.
-25. A glowing ancient brick structure revealed, mystery mood.
-26. An ancient in-home brick toilet glowing, surprising.
-27. A glowing "4000 साल पहले" caption space over the toilet.
-28. Ancient covered drainage channels glowing along streets.
-29. A glowing cross-section of the drainage system, clean.
-30. A proud ancient engineer glowing beside his design.
-31. Ancient Roman city glowing at golden hour, grand.
-32. A mysterious glowing Roman stone structure, teaser.
-33. Roman communal toilet with rows of stone seats, glowing.
-34. Open Roman toilet bench, no partitions, comic glow.
-35. Romans chatting side by side on toilets, funny warm glow.
-36. A lively Roman toilet social scene glowing, comic.
-37. A glowing crossed-out toilet-paper symbol, playful.
-38. A Roman sponge-on-a-stick tool glowing, curious.
-39. A shared sponge-stick glowing, comic disgust mood.
-40. A glowing classic sit-down toilet revealed dramatically.
-41. A 1500s English inventor in a dim study, warm lamp glow.
-42. An early flush toilet design glowing, vintage blueprint.
-43. Skeptical old townsfolk frowning at it, dim glow.
-44. The toilet design gathering dust under a faint glow.
-45. A Victorian workshop glowing, improved toilet on bench.
-46. Many Victorian homes with glowing windows, spreading.
-47. A comfortable-looking glowing sit-toilet, cozy warm glow.
-48. A glowing caution "?" over the sitting toilet, playful.
-49. A simple glowing diagram: bent path while sitting, clean.
-50. Split glowing comparison: squat vs sit posture, clear.
-51. A proud ancient squatting figure glowing triumphantly.
-52. A modern person on a toilet looking puzzled, comic glow.
-53. A glowing small foot-stool revealed, playful spotlight.
-54. A modern toilet stool glowing in a clean bathroom, warm.
-55. Feet on stool recreating the squat angle, glowing diagram.
-56. A full-circle glowing loop from squat to stool, comic.
-57. The funny one-leg-up pose glowing, comic spotlight.
-58. A trio of comic experimental poses glowing in a row.
-59. A man trying to stand awkwardly, comic warm glow.
-60. A man wobbling on one leg, exaggerated comic glow.
-61. The squatting pose glowing as the "winner", playful.
-62. A glowing harmony-of-nature motif around the squat.
-63. A faint forgotten ancient figure glowing softly, nostalgic.
-64. A modern doctor pointing at a squat diagram, warm glow.
-65. Old and new glowing toilets merging, clever mood.
-66. A cheerful glowing emoji-style motif, playful dark.
-67. A glowing timeline from bush to modern toilet, sweeping.
-68. A glowing lightbulb "fun fact" motif, dark background.
-69. A glowing world map with warm dots over many regions.
-70. A glowing "correct" tick over the squat posture, clean.
-71. A playful glowing toilet-and-stool setup, warm comic.
-72. Feet resting on a glowing stool, cozy playful glow.
-73. A glowing comment + share motif, playful dark.
-74. FACTNAMA logo glowing with soft particles, dark.
-75. Glowing Subscribe + bell icon, warm cinematic end card.
 
 ---
 
